@@ -21,5 +21,8 @@ namespace MEN.Data.Models
 
         [Required]
         public bool IsCustom { get; set; } = false;
+
+        [Required]
+        public bool IsDeleted { get; set; }
     }
 }
