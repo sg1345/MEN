@@ -21,10 +21,10 @@ namespace MEN.Data.Repository
                 .ToArrayAsync();
         }
 
-        public async Task<Exercise?> GetExerciseAsync(Guid id)
+        public async Task<Exercise> GetExerciseAsync(Guid id)
         {
             return await DbContext.Exercises
-                .SingleOrDefaultAsync(e => e.Id == id);
+                .SingleAsync(e => e.Id == id);
         }
 
         public void UpdateExercise(Exercise exercise)
