@@ -5,7 +5,7 @@ namespace MEN.Data.Repository.Contracts
     public interface IExerciseRepository
     {
         Task<IEnumerable<Exercise>> GetAllExercisesAsync();
-        Task<Exercise?> GetExerciseAsync(Guid id);
+        Task<Exercise> GetExerciseAsync(Guid id);
         Task<int> SaveChangesAsync();
         Task AddExerciseAsync(Exercise exercise);
         void UpdateExercise(Exercise exercise); 
