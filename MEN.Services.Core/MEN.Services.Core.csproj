@@ -6,4 +6,10 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\MEN.Data\MEN.Data.csproj" />
+    <ProjectReference Include="..\MEN.GCommon\MEN.GCommon.csproj" />
+    <ProjectReference Include="..\MEN.Services.Models\MEN.Services.Models.csproj" />
+  </ItemGroup>
+
 </Project>
